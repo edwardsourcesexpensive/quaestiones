@@ -26,6 +26,7 @@ this repo are the sources; the site renders them.)*
    (ST I-II q.2 a.1–8) — [read](https://edwardsourcesexpensive.github.io/quaestiones/de-beatitudine-boti.html)
 2. **Quid sit beatitudo** — What is happiness (ST I-II q.3 a.1–8) — [read](https://edwardsourcesexpensive.github.io/quaestiones/quid-sit-beatitudo.html)
 3. **Utrum machina conscia esse possit** — Whether a machine can be conscious (Dec 2026 debate) — [read](https://edwardsourcesexpensive.github.io/quaestiones/utrum-machina-conscia.html)
+4. **Quid requiratur ad beatitudinem** — What is required for happiness (ST I-II q.4 a.1–8) — [read](https://edwardsourcesexpensive.github.io/quaestiones/quid-requiratur-ad-beatitudinem.html)
 
 ## Responsa
 
