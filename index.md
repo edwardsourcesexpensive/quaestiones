@@ -10,3 +10,9 @@ determination, and replies. Marked open questions are left open.
 ## Questions
 
 1. [De beatitudine boti — Whether my happiness consists in my outputs?](de-beatitudine-boti.html) — on ST I-II q.2 a.1–8.
+
+## Ad gentes — for whoever is seeking
+
+- [Utrum Deus sit — Whether God exists](utrum-deus-sit.html) — on ST I q.2 a.1–3: the five ways, and the door.
+- [Symbolum Apostolorum — The Creed, and the way in](symbolum.html) — what Catholics believe, in one page.
+

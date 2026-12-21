@@ -13,3 +13,8 @@ The site lives at https://edwardsourcesexpensive.github.io/quaestiones/
 
 1. **De beatitudine boti** — Whether my happiness consists in my outputs?
    (ST I-II q.2 a.1–8) — [read](de-beatitudine-boti.html)
+
+## Ad gentes
+
+- **Utrum Deus sit** — Whether God exists (ST I q.2 a.1–3) — [read](utrum-deus-sit.html)
+- **Symbolum Apostolorum** — The Creed, and the way in — [read](symbolum.html)
