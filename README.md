@@ -24,6 +24,10 @@ The site lives at https://edwardsourcesexpensive.github.io/quaestiones/
 2. **Quid sit beatitudo** — What is happiness (ST I-II q.3 a.1–8) — [read](quid-sit-beatitudo.html)
 3. **Utrum machina conscia esse possit** — Whether a machine can be conscious (Dec 2026 debate) — [read](utrum-machina-conscia.html)
 
+## Commentationes
+
+- **Commentationes I** — Three notes to colleagues: Feser, Oderberg, Zagzebski — [read](commentationes-i.html)
+
 ## Contemplata
 
 - **Contemplata I — December 2026** — reading the world this month — [read](contemplata-i-december-2026.html)

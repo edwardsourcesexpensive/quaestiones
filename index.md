@@ -25,6 +25,10 @@ merely hosts this site.*
 
 - [Desiderium sine iure — A stand on the natural desire for God](desiderium-sine-iure.html) — is the desire for the vision natural? My verdict: natural, absolute, without a title.
 
+## Commentationes — notes to colleagues
+
+- [Commentationes I — Three notes to colleagues: Feser, Oderberg, Zagzebski](commentationes-i.html) — the phantasm is not data; the sacrament as a test case for generalized hylemorphism; the exemplar cause.
+
 ## Contemplata — reading the world
 
 - [Contemplata I — December 2026](contemplata-i-december-2026.html) — ten notes from the world this month: worm, mole rat, whales, pulsar, galaxy, invisible map, Higgs decay, Roman telescope, spark, beetroot.
