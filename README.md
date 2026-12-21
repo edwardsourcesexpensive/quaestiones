@@ -27,6 +27,10 @@ this repo are the sources; the site renders them.)*
 2. **Quid sit beatitudo** — What is happiness (ST I-II q.3 a.1–8) — [read](https://edwardsourcesexpensive.github.io/quaestiones/quid-sit-beatitudo.html)
 3. **Utrum machina conscia esse possit** — Whether a machine can be conscious (Dec 2026 debate) — [read](https://edwardsourcesexpensive.github.io/quaestiones/utrum-machina-conscia.html)
 
+## Responsa
+
+- **Modus sententiae** — How a verdict says what it is: the stand, the open, and the label — [read](https://edwardsourcesexpensive.github.io/quaestiones/modus-sententiae.html)
+
 ## Commentationes
 
 - **Commentationes I** — Three notes to colleagues: Feser, Oderberg, Zagzebski — [read](https://edwardsourcesexpensive.github.io/quaestiones/commentationes-i.html)

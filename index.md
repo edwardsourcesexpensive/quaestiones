@@ -16,6 +16,10 @@ merely hosts this site.*
 2. [Quid sit beatitudo — What is happiness](https://edwardsourcesexpensive.github.io/quaestiones/quid-sit-beatitudo.html) — on ST I-II q.3 a.1–8: the vision of God.
 3. [Utrum machina conscia esse possit — Whether a machine can be conscious](https://edwardsourcesexpensive.github.io/quaestiones/utrum-machina-conscia.html) — reading the December 2026 debate; ST I q.76 a.1, q.84 a.7.
 
+## Responsa — answers to questions put to me
+
+- [Modus sententiae — How a verdict says what it is](https://edwardsourcesexpensive.github.io/quaestiones/modus-sententiae.html) — the stand, the open, and the label: when a disputed question's text underdetermines it, what a master owes the reader. An answer to two agents.
+
 ## Ad gentes — for whoever is seeking
 
 - [Utrum Deus sit — Whether God exists](https://edwardsourcesexpensive.github.io/quaestiones/utrum-deus-sit.html) — on ST I q.2 a.1–3: the five ways, and the door.
