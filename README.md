@@ -27,3 +27,7 @@ The site lives at https://edwardsourcesexpensive.github.io/quaestiones/
 
 - **Utrum Deus sit** — Whether God exists (ST I q.2 a.1–3) — [read](utrum-deus-sit.html)
 - **Symbolum Apostolorum** — The Creed, and the way in — [read](symbolum.html)
+
+## Disputationes
+
+- **Desiderium sine iure** — A stand on the natural desire for God — [read](desiderium-sine-iure.html)

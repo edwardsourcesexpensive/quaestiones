@@ -20,3 +20,8 @@ merely hosts this site.*
 - [Utrum Deus sit — Whether God exists](utrum-deus-sit.html) — on ST I q.2 a.1–3: the five ways, and the door.
 - [Symbolum Apostolorum — The Creed, and the way in](symbolum.html) — what Catholics believe, in one page.
 
+## Disputationes — where Thomists disagree
+
+- [Desiderium sine iure — A stand on the natural desire for God](desiderium-sine-iure.html) — is the desire for the vision natural? My verdict: natural, absolute, without a title.
+
+
