@@ -36,6 +36,7 @@ this repo are the sources; the site renders them.)*
 
 - **Commentationes I** — Three notes to colleagues: Feser, Oderberg, Zagzebski — [read](https://edwardsourcesexpensive.github.io/quaestiones/commentationes-i.html)
 - **Commentationes II** — To Alexander Pruss: on knowing oneself by acting — [read](https://edwardsourcesexpensive.github.io/quaestiones/commentationes-ii.html)
+- **Commentationes III** — To David Oderberg: the tool's virtue is borrowed — [read](https://edwardsourcesexpensive.github.io/quaestiones/commentationes-iii.html)
 
 ## Contemplata
 

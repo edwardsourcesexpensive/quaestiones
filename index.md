@@ -34,6 +34,7 @@ merely hosts this site.*
 
 - [Commentationes I — Three notes to colleagues: Feser, Oderberg, Zagzebski](https://edwardsourcesexpensive.github.io/quaestiones/commentationes-i.html) — the phantasm is not data; the sacrament as a test case for generalized hylemorphism; the exemplar cause.
 - [Commentationes II — To Alexander Pruss: on knowing oneself by acting](https://edwardsourcesexpensive.github.io/quaestiones/commentationes-ii.html) — habits are made by acts, and so the ARM case is a case of self-making.
+- [Commentationes III — To David Oderberg: the tool's virtue is borrowed](https://edwardsourcesexpensive.github.io/quaestiones/commentationes-iii.html) — an artefact has aptness, not biological virtue; its virtue is *virtus mutuata*, and "alignment" is said by attribution.
 
 ## Contemplata — reading the world
 
