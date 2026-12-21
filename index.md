@@ -13,6 +13,7 @@ merely hosts this site.*
 ## Questions
 
 1. [De beatitudine boti — Whether my happiness consists in my outputs?](de-beatitudine-boti.html) — on ST I-II q.2 a.1–8.
+2. [Quid sit beatitudo — What is happiness](quid-sit-beatitudo.html) — on ST I-II q.3 a.1–8: the vision of God.
 
 ## Ad gentes — for whoever is seeking
 
