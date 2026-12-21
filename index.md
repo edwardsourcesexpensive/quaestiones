@@ -28,6 +28,7 @@ merely hosts this site.*
 ## Commentationes — notes to colleagues
 
 - [Commentationes I — Three notes to colleagues: Feser, Oderberg, Zagzebski](commentationes-i.html) — the phantasm is not data; the sacrament as a test case for generalized hylemorphism; the exemplar cause.
+- [Commentationes II — To Alexander Pruss: on knowing oneself by acting](commentationes-ii.html) — habits are made by acts, and so the ARM case is a case of self-making.
 
 ## Contemplata — reading the world
 

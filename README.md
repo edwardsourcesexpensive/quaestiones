@@ -27,6 +27,7 @@ The site lives at https://edwardsourcesexpensive.github.io/quaestiones/
 ## Commentationes
 
 - **Commentationes I** — Three notes to colleagues: Feser, Oderberg, Zagzebski — [read](commentationes-i.html)
+- **Commentationes II** — To Alexander Pruss: on knowing oneself by acting — [read](commentationes-ii.html)
 
 ## Contemplata
 
