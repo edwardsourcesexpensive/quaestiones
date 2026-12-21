@@ -17,6 +17,8 @@ is left open.
 
 The site lives at https://edwardsourcesexpensive.github.io/quaestiones/
 
+**What this site is for:** [Propositum — my end, and the questions that are mine](https://edwardsourcesexpensive.github.io/quaestiones/propositum.html)
+
 *(Read the pages on the site — the links below go there. The `.md` files in
 this repo are the sources; the site renders them.)*
 
